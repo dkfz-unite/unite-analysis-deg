@@ -66,7 +66,7 @@ The image of the service is available in our [registry](https://github.com/dkfz-
 
 The image is built by the [docker-images](.github/workflows/docker-images.yml) workflow on pushes to `main`: it checks out [unite-commands](https://github.com/dkfz-unite/unite-commands), publishes it with `publish-linux-x64.sh` and `publish-linux-arm64.sh`, copies the result (`commands` executable) to `./app`, builds amd64 and arm64 images with the [Dockerfile](Dockerfile) and pushes them under one `latest` manifest.
 
-To build an image locally, publish unite-commands for the target platform to `./app` first (the `app` directory in the repository is replaced by the workflow and is not a current build):
+To build an image locally, publish unite-commands for the target platform to `./app` first (`app` is not committed and is ignored by Git):
 ```bash
 # in the unite-commands repository
 sh publish-linux-x64.sh # or publish-linux-arm64.sh
