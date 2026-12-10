@@ -1,1 +1,4 @@
 .DS_Store
+
+# unite-commands build, published into app/ by the image workflow; not committed.
+/app/
